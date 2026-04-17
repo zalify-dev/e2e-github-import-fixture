@@ -8,7 +8,7 @@ export default function Home() {
       <main className={styles.main}>
         <Image className={styles.logo} src="/next.svg" alt="Next.js logo" width={100} height={20} priority />
         <div className={styles.intro}>
-          <h1>Non-opinionated TypeScript starter for Next.js</h1>
+          <h1>Hello from z1 API Proper Send</h1>
           <p>Highly scalable foundation with the best DX. All the tools you need to build your Next project.</p>
         </div>
         <div className={styles.ctas}>
