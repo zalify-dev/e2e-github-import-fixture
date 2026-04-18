@@ -7,6 +7,10 @@
 
   --button-primary-hover: #383838;
 
+  --lab-check-bg: #eef2ff;
+  --lab-check-text: #4338ca;
+  --lab-check-border: #c7d2fe;
+
   display: flex;
   min-height: 100vh;
   align-items: center;
@@ -94,7 +98,21 @@ a.primary {
 }
 
 @media (max-width: 600px) {
-  .main {
+.labCheck {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  background-color: var(--lab-check-bg);
+  color: var(--lab-check-text);
+  border: 1px solid var(--lab-check-border);
+  margin-bottom: 24px;
+}
+
+.main {
+
     padding: 48px 24px;
   }
 
@@ -122,5 +140,9 @@ a.primary {
     --text-secondary: #999;
 
     --button-primary-hover: #ccc;
+
+    --lab-check-bg: #1e1b4b;
+    --lab-check-text: #a5b4fc;
+    --lab-check-border: #312e81;
   }
 }
